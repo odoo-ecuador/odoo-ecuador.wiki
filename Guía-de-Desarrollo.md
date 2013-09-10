@@ -1,0 +1,1 @@
+Aquí se detalla la guía base de desarrollo especifica para módulos de la localización, esta es información complementaria a la guía básica de desarrollo de OpenERP.
