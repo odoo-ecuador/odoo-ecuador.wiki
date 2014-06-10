@@ -29,7 +29,7 @@ fast_suite = [
 ]
 </pre>
 
-Para el contenido de mi_test.py se puede revisar la documentación de `unittest2` y las pruebas definidas en los módulos de este repositorio.
+Para el contenido de mi_test.py debe revisar la documentación de `unittest2` y las pruebas definidas en los módulos de este repositorio.
 
 Así entonces podremos ejecutar las pruebas con el comando:
 
