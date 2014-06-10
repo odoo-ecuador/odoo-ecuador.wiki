@@ -29,6 +29,8 @@ fast_suite = [
 ]
 </pre>
 
+Para el contenido de mi_test.py se puede revisar la documentación de `unittest2` y las pruebas definidas en los módulos de este repositorio.
+
 Así entonces podremos ejecutar las pruebas con el comando:
 
     $ ./openerp-server --addons-path=addons -d base_prueba -i mi_modulo --test-enable --log-level=test
