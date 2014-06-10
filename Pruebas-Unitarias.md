@@ -30,6 +30,7 @@ fast_suite = [
 </pre>
 
 Así entonces podremos ejecutar las pruebas con el comando:
+
     $ ./openerp-server --addons-path=addons -d base_prueba -i mi_modulo --test-enable --log-level=test
 
 Entonces tendremos en el output del sistema los resultados de las pruebas unitarias.
