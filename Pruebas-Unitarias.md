@@ -1,4 +1,4 @@
-Para las pruebas unitarias Odoo usa la libería [unittest2](https://pypi.python.org/pypi/unittest2)
+Para las pruebas unitarias Odoo usa la libería [unittest2](https://pypi.python.org/pypi/unittest2) para información a detalle de la librería revisar su documentación.
 
 Cómo escribir una prueba unitaria
 ---------------------------------
@@ -28,3 +28,8 @@ fast_suite = [
     mi_test
 ]
 </pre>
+
+Así entonces podremos ejecutar las pruebas con el comando:
+    $ ./openerp-server --addons-path=addons -d base_prueba -i mi_modulo --test-enable --log-level=test
+
+Entonces tendremos en el output del sistema los resultados de las pruebas unitarias.
