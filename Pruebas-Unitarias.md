@@ -1,7 +1,7 @@
-Para las pruebas unitarias Odoo usa la libería: [unittest2] https://pypi.python.org/pypi/unittest2.
+Para las pruebas unitarias Odoo usa la libería [unittest2](https://pypi.python.org/pypi/unittest2)
 
-Cómo escribir una prueba unitaria:
-----------------------------------
+Cómo escribir una prueba unitaria
+---------------------------------
 
 Para escribir las pruebas unitarias es necesario seguir los siguientes pasos:
 
