@@ -57,4 +57,4 @@ Si no tenemos odoo en nuestro computador
     (odoo7 )$ git checkout 7.0
     (odoo7 )$ ./openerp-server --addons-path=addons
 
-Listo, revisamos `http://localhost:8069`y odoo esta corriendo en un ambiente aislado.
+Listo, revisamos `http://localhost:8069` y odoo esta corriendo en un ambiente aislado.
