@@ -44,6 +44,17 @@ Nos deja listo nuestro ambiente para instalar las librerías requeridas por odoo
 Instalación de librerías Python
 -------------------------------
 
+**Importante:** _las librerías son para la versión 7.0_
+
 He publicado una [lista de librerías requeridas](https://gist.github.com/ovnicraft/11149797) para que `pip` haga el trabajo por mi, ejecutamos:
 
     (odoo7) $ pip install -r https://gist.githubusercontent.com/ovnicraft/11149797/raw/5cc0514d3723d19af1aa8c2e8c194c2cef4942ab/odoo_requirements.txt
+
+Si no tenemos odoo en nuestro computador
+
+    (odoo7 )$ git clone https://github.com/odoo/odoo.git
+    (odoo7 )$ cd odoo
+    (odoo7 )$ git checkout 7.0
+    (odoo7 )$ ./openerp-server --addons-path=addons
+
+Listo, revisamos `http://localhost:8069`y odoo esta corriendo en un ambiente aislado.
