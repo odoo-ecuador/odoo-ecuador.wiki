@@ -1,6 +1,6 @@
 Intro
 -----
-La forma mas común es seguir la [guía](https://doc.openerp.com/install/linux/server/) oficial de instalación de odoo pero no olvidemos que es una app python, lo que nos indica que debemos usar las mejores prácticas para ambientes de desarrollo.
+La forma mas común es seguir la [guía](https://doc.openerp.com/install/linux/server/) oficial de instalación de odoo pero `no olvidemos` que es una app python, lo que nos indica que debemos usar las mejores prácticas para ambientes de desarrollo.
 
 Librerías base & headers para compilación
 -----------------------------------------
