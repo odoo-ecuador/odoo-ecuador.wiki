@@ -1,6 +1,6 @@
 Intro
 -----
-La forma mas común es seguir la [guía](https://doc.openerp.com/install/linux/server/) oficial de instalación de odoo pero `no olvidemos` que es una app python, lo que nos indica que debemos usar las mejores prácticas para ambientes de desarrollo.
+La forma mas común es seguir la [guía](https://doc.openerp.com/install/linux/server/) oficial de instalación de odoo pero **no olvidemos** que es una app python, lo que nos indica que debemos usar las mejores prácticas para ambientes de desarrollo.
 
 Librerías base & headers para compilación
 -----------------------------------------
@@ -23,3 +23,27 @@ Virtualenv
 En la documentación de [virtualenv](http://virtualenv.readthedocs.org/en/latest/) se puede encontrar cómo usarlo a detalle, para acelerar el trabajo usamos [virtualenv-wrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
 
     $ pip install virtualenvwrapper
+
+Creación de ambiente de desarrollo
+----------------------------------
+
+Activamos virtualenv
+    
+    $ source /usr/local/bin/virtualenvwrapper.sh
+
+Creamos un ambiente
+<pre>
+$ mkvirtualenv odoo7
+New python executable in odoo7/bin/python
+Installing setuptools, pip...done.
+(odoo7) $ 
+</pre>
+
+Nos deja listo nuestro ambiente para instalar las librerías requeridas por odoo.
+
+Instalación de librerías Python
+-------------------------------
+
+He publicado una [lista de librerías requeridas](https://gist.github.com/ovnicraft/11149797) para que `pip` haga el trabajo por mi, ejecutamos:
+
+    (odoo7) $ pip install -r https://gist.githubusercontent.com/ovnicraft/11149797/raw/5cc0514d3723d19af1aa8c2e8c194c2cef4942ab/odoo_requirements.txt
