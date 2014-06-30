@@ -22,7 +22,7 @@ Virtualenv
 
 En la documentación de [virtualenv](http://virtualenv.readthedocs.org/en/latest/) se puede encontrar cómo usarlo a detalle, para acelerar el trabajo usamos [virtualenv-wrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
 
-    $ pip install virtualenvwrapper
+    $ sudo pip install virtualenvwrapper
 
 Creación de ambiente de desarrollo
 ----------------------------------
