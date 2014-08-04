@@ -2,7 +2,8 @@ Bienvenido a la wiki de la localización de OpenERP para Ecuador, en este sitio 
 
 Los requerimientos iniciales identificados son:
 
-* Facturas de proveedores: validar numero de factura, numero de retención
+* Facturas de proveedores: validar numero de factura
+* Permitir ingreso de numero de retención manual en factura de proveedor, validar contra autorizacion activa
 * Autorizaciones de SRI: documentos de proveedor, cliente y empresa
 * Soporte para liquidaciones de compra
 * Impuestos: Agregar identificar de impuestos para IVA, IVA 0, Retencion IVA, Retencion Renta
