@@ -48,7 +48,7 @@ Instalación de librerías Python
 
 He publicado una [lista de librerías requeridas](https://gist.github.com/ovnicraft/11149797) para que `pip` haga el trabajo por mi, ejecutamos:
 
-    (odoo7) $ pip install -r https://gist.githubusercontent.com/ovnicraft/11149797/raw/5cc0514d3723d19af1aa8c2e8c194c2cef4942ab/odoo_requirements.txt
+    (odoo7) $ pip install -r https://gist.githubusercontent.com/ovnicraft/11149797/raw/c883f4ebe2b2dc91d200b529fcd5db2c2bce6545/odoo_requirements.txt
 
 Si no tenemos odoo en nuestro computador
 
