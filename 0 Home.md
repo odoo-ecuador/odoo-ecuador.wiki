@@ -6,5 +6,5 @@ Si conoces nuevos requerimientos y/o errores en los módulos publicados, abre un
 
 ## Navegación Rápida
 
-* [[Guía de Desarrollo]]
-* [[Pruebas Unitarias]]
+* [[2.1 Guía de Desarrollo]]
+* [[2.2 Pruebas Unitarias]]
