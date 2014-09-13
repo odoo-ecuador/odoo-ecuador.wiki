@@ -1,1 +1,3 @@
-Se describe a Odoo Ecuador
+# Qué es Odoo Ecuador ?
+
+# Más Información
