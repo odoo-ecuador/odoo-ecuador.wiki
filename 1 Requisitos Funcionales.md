@@ -1,3 +1,5 @@
+_TODO: abrir una página por item_
+
 Los requerimientos iniciales identificados son:
 
 * Facturas de proveedores: validar numero de factura
