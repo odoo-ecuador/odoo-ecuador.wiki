@@ -1,0 +1,1 @@
+Se describe a Odoo Ecuador
