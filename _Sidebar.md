@@ -1,2 +1,0 @@
-* [[Requisitos Funcionales]]
-* [[Pruebas Unitarias]]
