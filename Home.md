@@ -9,4 +9,4 @@ Si conoces nuevos requerimientos y/o errores en los módulos publicados, abre un
 | Acerca de Odoo Ecuador|Proyecto & Comunidad|Instalación|Documentación Técnica| 
 |---|---|---|---|
 |[[Acerca de Odoo Ecuador]]|[[Proyecto y Comunidad]]|[[Guía de Instalación]]|[[Roadmap]]|
-|Introducción sobre Localización|Descripción de Organización de Comunidad y Objetivos de Proyecto|Pasos para instalar Odoo Ecuador y detalles sobre cada versión|Documentación sobre el planificación del desarrollo de la localización|
+|Introducción sobre Localización|Descripción de Organización de Comunidad y Objetivos de Proyecto|Pasos para instalar Odoo Ecuador y detalles sobre cada versión|Documentación sobre la planificación del desarrollo de la localización|
