@@ -8,7 +8,7 @@ Si conoces nuevos requerimientos y/o errores en los módulos publicados, abre un
 ## Navegación Rápida
 | Acerca de Odoo Ecuador|Proyecto & Comunidad|Instalación|Especificaciones Técnicas| 
 |---|---|---|---|
-|[[Acerca de Odoo Ecuador]]|[[Proyecto y Comunidad]]|Guía de Instalación|Especificaciones Técnicas|
+|[[Acerca de Odoo Ecuador]]|[[Proyecto y Comunidad]]|[[Guía de Instalación]]|[[Especificaciones Técnicas]]|
 |Introducción sobre Localización|Descripción de Organización de Comunidad y Objetivos de Proyecto|Pasos para instalar Odoo Ecuador y detalles sobre cada versión|Detalle de requisitos funcionales respecto a localización|
 
 * [[1 Requisitos Funcionales]]
