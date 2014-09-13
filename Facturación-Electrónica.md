@@ -7,3 +7,17 @@ La institución que define esta especificaciones es el [Servicio de Rentas Inter
 
 La última versión de especificación para comprobantes electrónicos publicada a la fecha de creación de esta wiki es la [1.6](http://www.sri.gob.ec/DocumentosAlfrescoPortlet/descargar/1e910f0f-6bee-4803-a7f8-05bd3551f6cb/FICHA_TECNICA_COMPROBANTES_ELECTRONICOS+versi%F3n+1.6.pdf) vigente desde agosto de 2014.
 
+El documento de referencia de especificación es transcrito aquí.
+
+# Tabla de contenidos
+
+## Consideraciones Generales
+
+Las siguientes especificaciones operativas y técnicas se enmarcan a las siguientes descripciones:
+
+* Solicitud de Certificación de Emisión de Comprobantes Electrónicos y Claves para uso en emisión normal (en ambiente de pruebas y en producción);
+* Lineamientos en la parametrización de aplicativos del sujeto pasivo (Estándar en Firmas Electrónicas);
+* Servicios Expuestos a través de WEB Services, Conexiones con el Internet para la autorización en línea de comprobantes electrónicos;
+* Uso de la Herramienta para generar, firmar y solicitar autorización de los comprobantes electrónicos, que va a poner a disposición el Servicio de Rentas Internas (SRI) en el portal WEB Institucional;
+* Esquemas XSD, formatos XML (generación individual y generación agrupados por lotes de comprobantes electrónicos para solicitar la autorización).
+Los emisores de comprobantes firmados electrónicamente operarán con certificados digitales de firma electrónica adquiridos en cualquiera de las Entidades de Certificación autorizadas en el país.
