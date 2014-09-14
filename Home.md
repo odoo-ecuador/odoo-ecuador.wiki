@@ -1,4 +1,4 @@
-Bienvenido a la wiki de la localización de Odoo para Ecuador, en este sitio publicaremos diferentes aspectos sobre la localización.
+Bienvenido a la wiki de la localización de Odoo para Ecuador, en este sitio publicaremos diferentes aspectos sobre el proyecto.
 
 Puedes revisar las diferentes páginas wiki para encontrar más información.
 
