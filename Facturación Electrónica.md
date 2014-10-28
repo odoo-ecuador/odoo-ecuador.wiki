@@ -14,6 +14,7 @@ El documento de referencia de especificación es transcrito aquí, se omiten las
  * Que son los [Comprobantes electrónicos](http://www.sri.gob.ec/web/10138/10109)
  * [Requisitos](http://www.sri.gob.ec/web/10138/10111) para emitir Comprobantes Electrónicos
  * [Herramienta](http://www.sri.gob.ec/web/10138/10117) del SRI para generar y firmar Comprobantes Electrónicos
+ * Tipos y costos de firma electrónica en el [Banco Central del Ecuador](https://www.eci.bce.ec/preguntas-frecuentes#17)
 
 
 # Tabla de contenidos
