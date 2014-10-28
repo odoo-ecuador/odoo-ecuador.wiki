@@ -9,6 +9,13 @@ La última versión de especificación para comprobantes electrónicos publicada
 
 El documento de referencia de especificación es transcrito aquí, se omiten las referencias legales y procesos de solicitud.
 
+## Lecturas Importantes
+
+ * Que son los [Comprobantes electrónicos](http://www.sri.gob.ec/web/10138/10109)
+ * [Requisitos](http://www.sri.gob.ec/web/10138/10111) para emitir Comprobantes Electrónicos
+ * [Herramienta](http://www.sri.gob.ec/web/10138/10117) del SRI para generar y firmar Comprobantes Electrónicos
+
+
 # Tabla de contenidos
 
 ## Consideraciones Generales
