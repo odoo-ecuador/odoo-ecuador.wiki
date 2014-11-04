@@ -11,6 +11,7 @@ El documento de referencia de especificación es transcrito aquí, se omiten las
 
 ## Lecturas Importantes
 
+ * Infraestructura de clave púlbica: [PKI](http://es.wikipedia.org/wiki/Infraestructura_de_clave_p%C3%BAblica)
  * Que son los [Comprobantes electrónicos](http://www.sri.gob.ec/web/10138/10109)
  * [Requisitos](http://www.sri.gob.ec/web/10138/10111) para emitir Comprobantes Electrónicos
  * [Herramienta](http://www.sri.gob.ec/web/10138/10117) del SRI para generar y firmar Comprobantes Electrónicos
