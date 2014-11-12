@@ -5,7 +5,7 @@ Este documento pretende describir las especificaciones técnicas para la generac
 
 La institución que define esta especificaciones es el [Servicio de Rentas Internas](www.sri.gob.ec) en su página web de [facturación electrónica](http://www.sri.gob.ec/web/10138/10109) tiene todas las publicaciones de ley así como las especificaciones técnicas actualizadas.
 
-La última versión de especificación para comprobantes electrónicos publicada a la fecha de creación de esta wiki es la [1.7](http://www.sri.gob.ec/DocumentosAlfrescoPortlet/descargar/ddc0abea-c201-423f-a0e1-9c3f7f0acec8/FICHA+TECNICA+COMPROBANTES+ELECTR_NICOS+versi_n+1.7+07102014.pdf) vigente desde agosto de 2014.
+La última versión de especificación para comprobantes electrónicos publicada a la fecha de creación de esta wiki es la [1.7](http://www.sri.gob.ec/DocumentosAlfrescoPortlet/descargar/ddc0abea-c201-423f-a0e1-9c3f7f0acec8/FICHA+TECNICA+COMPROBANTES+ELECTR_NICOS+versi_n+1.7+07102014.pdf) vigente desde octubre de 2014.
 
 El documento de referencia de especificación es transcrito aquí, se omiten las referencias legales y procesos de solicitud.
 
