@@ -29,7 +29,7 @@ Activamos virtualenv
 Creamos un ambiente
 <pre>
 $ mkvirtualenv odoo8
-New python executable in odoo7/bin/python
+New python executable in odoo8/bin/python
 Installing setuptools, pip...done.
 (odoo8) $ 
 </pre>
@@ -43,13 +43,13 @@ Instalación de librerías Python
 
 He publicado una [lista de librerías requeridas](https://gist.github.com/ovnicraft/11149797) para que `pip` haga el trabajo por mi, ejecutamos:
 
-    (odoo7) $ pip install -r https://gist.githubusercontent.com/ovnicraft/11149797/raw/c883f4ebe2b2dc91d200b529fcd5db2c2bce6545/odoo_requirements.txt
+    (odoo7) $ pip install -r https://raw.githubusercontent.com/odoo/odoo/8.0/requirements.txt
 
 Si no tenemos odoo en nuestro computador
 
-    (odoo7 )$ git clone https://github.com/odoo/odoo.git
-    (odoo7 )$ cd odoo
-    (odoo7 )$ git checkout 7.0
-    (odoo7 )$ ./openerp-server --addons-path=addons
+    (odoo8 )$ git clone https://github.com/odoo/odoo.git
+    (odoo8 )$ cd odoo
+    (odoo8 )$ git checkout 8.0
+    (odoo8 )$ ./openerp-server --addons-path=addons
 
 Listo, revisamos `http://localhost:8069` y odoo esta corriendo en un ambiente aislado.
