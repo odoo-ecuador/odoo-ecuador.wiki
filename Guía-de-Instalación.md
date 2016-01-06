@@ -41,7 +41,7 @@ Instalación de librerías Python
 
 **Importante:** _las librerías son para la versión 8.0_
 
-He publicado una [lista de librerías requeridas](https://gist.github.com/ovnicraft/11149797) para que `pip` haga el trabajo por mi, ejecutamos:
+He publicado una [lista de librerías requeridas](https://raw.githubusercontent.com/odoo/odoo/8.0/requirements.txt) para que `pip` haga el trabajo por mi, ejecutamos:
 
     (odoo7) $ pip install -r https://raw.githubusercontent.com/odoo/odoo/8.0/requirements.txt
 
