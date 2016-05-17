@@ -7,7 +7,7 @@ Librerías base & headers para compilación
 
 Existen librerías básica a instalarse como `postgresl, libxml, libxslt, libpq-dev` que se deben instalar usando el manejador de paquetes, el ejemplo para ubuntu:
 
-    $ sudo apt-get install postgresql libpq-dev libjpeg62-dev libpng++-dev python-dev libxml2-dev libxslt1-dev 
+    $ sudo apt-get install postgresql libpq-dev libjpeg62-dev libpng++-dev python-dev libxml2-dev libxslt1-dev libsasl2-dev python-dev libldap2-dev libssl-dev
 
 Importante instalar `pip`, nos facilitará la vida ! 
   
